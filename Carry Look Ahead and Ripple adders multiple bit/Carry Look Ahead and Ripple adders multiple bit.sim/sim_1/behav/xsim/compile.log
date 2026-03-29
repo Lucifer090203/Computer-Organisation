@@ -1,0 +1,4 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/boral/Desktop/Projects/Computer Organisation/Carry Look Ahead and Ripple adders multiple bit/Carry Look Ahead and Ripple adders multiple bit.srcs/sources_1/new/Carry_Look_Ahead_Adder_4_Bit.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'CLA_Adder'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/boral/Desktop/Projects/Computer Organisation/Carry Look Ahead and Ripple adders multiple bit/Carry Look Ahead and Ripple adders multiple bit.srcs/sim_1/new/CLA_tb.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_CLA_Adder'
